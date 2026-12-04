@@ -70,7 +70,7 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
-
+st.caption("My Personal Finance Dashboard")
 st.markdown(
     f"""
     <style>
