@@ -71,6 +71,8 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 st.caption("My Personal Finance Dashboard")
+st.title("My Finance Dashboard")
+st.caption("Personal learning project")
 st.markdown(
     f"""
     <style>
